@@ -18,12 +18,12 @@ We presently support JOA 5.5 installation on macOS 10.15 and higher. It may work
 
 ### macOS 10.15 Downloads
 ::::{grid} 2
-:::{grid-item-card} {octicon}`download` Download Standard JOA 5.5
-:link: https://cchdo.ucsd.edu/data/22051/JOA5.5.zip
+:::{grid-item-card} [{octicon}`download` Download Standard JOA 5.5](https://cchdo.ucsd.edu/data/22051/JOA5.5.zip)
+
 126.8 MB
 :::
-:::{grid-item-card} {octicon}`download` Download Pro JOA 5.5.1
-:link: https://cchdo.ucsd.edu/data/24533/JOA5.5.1_Pro.zip
+:::{grid-item-card} [{octicon}`download` Download Pro JOA 5.5.1](https://cchdo.ucsd.edu/data/24533/JOA5.5.1_Pro.zip)
+
 127.6 MB
 :::
 ::::
@@ -35,12 +35,12 @@ Also see the [Windows specific installation instructions](windows_specific_insta
 
 ### Windows Downloads
 ::::{grid} 2
-:::{grid-item-card} {octicon}`download` Download Standard JOA 5.5
-:link: https://cchdo.ucsd.edu/data/22050/JOA_5.5_Setup.msi
+:::{grid-item-card} [{octicon}`download` Download Standard JOA 5.5](https://cchdo.ucsd.edu/data/22050/JOA_5.5_Setup.msi)
+
 61.4 MB
 :::
-:::{grid-item-card} {octicon}`download` Download Pro JOA 5.5
-:link: https://cchdo.ucsd.edu/data/22047/JOA_5.5_pro_Setup.msi
+:::{grid-item-card} [{octicon}`download` Download Pro JOA 5.5](https://cchdo.ucsd.edu/data/22047/JOA_5.5_pro_Setup.msi)
+
 61.4 MB
 :::
 ::::
